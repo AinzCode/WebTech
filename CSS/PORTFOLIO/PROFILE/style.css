@@ -1,0 +1,194 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f6f9;
+    color: #333333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #123b66;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 5px 0;
+}
+
+nav {
+    background-color: #0d2d4d;
+    padding: 12px 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #d8eaff;
+}
+
+main {
+    width: min(100% - 32px, 1000px);
+    margin: 30px auto;
+}
+
+.section {
+    background-color: white;
+    margin-bottom: 24px;
+    padding: 28px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.section h2 {
+    color: #123b66;
+    margin-top: 0;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.about-content img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #d7e3ef;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+}
+
+.skills-list li {
+    background-color: #e7f0f8;
+    color: #123b66;
+    padding: 9px 15px;
+    border-radius: 20px;
+}
+
+.card-container {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    flex: 1 1 220px;
+    padding: 20px;
+    border: 1px solid #d5dee7;
+    border-radius: 8px;
+    background-color: #fbfdff;
+}
+
+.project-card h3 {
+    color: #176b45;
+    margin-top: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 600px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #b9c5d1;
+    border-radius: 5px;
+    font: inherit;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #8bb8e5;
+    border-color: #145da0;
+}
+
+button {
+    width: fit-content;
+    padding: 11px 20px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #145da0;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d3f70;
+}
+
+.form-note {
+    color: #666666;
+    font-size: 13px;
+}
+
+footer {
+    background-color: #0d2d4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section {
+        padding: 20px;
+    }
+}
